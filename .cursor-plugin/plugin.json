@@ -22,8 +22,8 @@
       "TRUSTABL_VERSION": {
         "type": "string",
         "title": "Trustabl version",
-        "description": "Release tag to run (e.g. v0.1.16), or 'latest' for the newest release. Defaults to the release this plugin is pinned to.",
-        "default": "v0.1.16"
+        "description": "Release tag to run (e.g. v0.1.17), or 'latest' for the newest release. Defaults to the release this plugin is pinned to.",
+        "default": "v0.1.17"
       },
       "GITHUB_TOKEN": {
         "type": "string",

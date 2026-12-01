@@ -186,7 +186,7 @@ Both optional, set in Cursor's plugin settings:
 
 | Variable | Default | Description |
 |---|---|---|
-| `TRUSTABL_VERSION` | `v0.1.16` | Release tag to run (with the `v`), or `latest` for the newest release. See below. |
+| `TRUSTABL_VERSION` | `v0.1.17` | Release tag to run (with the `v`), or `latest` for the newest release. See below. |
 | `GITHUB_TOKEN` | _(none)_ | Only used to download the release binary; avoids GitHub's 60-requests/hour anonymous limit. |
 
 `TRUSTABL_BIN` (env) forces a specific binary — useful if you already have
@@ -194,7 +194,7 @@ Both optional, set in Cursor's plugin settings:
 
 ### Engine version
 
-By default the plugin downloads one exact trustabl release, `v0.1.16`, checks
+By default the plugin downloads one exact trustabl release, `v0.1.17`, checks
 its sha256 against that release's `checksums.txt`, and caches it under
 `~/.trustabl-cursor/<version>/`. A new trustabl release does not change your
 results until this plugin moves the pin; each move is a reviewed pull request.
