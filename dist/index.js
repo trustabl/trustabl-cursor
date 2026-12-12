@@ -21163,7 +21163,7 @@ import path from "node:path";
 var REPO = "trustabl/agent-reliability-analyzer";
 var log = (msg) => process.stderr.write(`[trustabl] ${msg}
 `);
-var DEFAULT_VERSION = "v0.1.17";
+var DEFAULT_VERSION = "v0.1.19";
 var setting = (value) => {
   const v = value?.trim();
   return v && !/^\$\{[^}]*\}$/.test(v) ? v : void 0;
