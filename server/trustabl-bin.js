@@ -22,7 +22,7 @@ const log = (msg) => process.stderr.write(`[trustabl] ${msg}\n`);
  * (engine-bump.yml opens that pull request). Keep it equal to the
  * TRUSTABL_VERSION default in .cursor-plugin/plugin.json.
  */
-export const DEFAULT_VERSION = "v0.1.19";
+export const DEFAULT_VERSION = "v0.1.20";
 
 /**
  * Optional settings arrive as ${VAR} placeholders that the host substitutes.
